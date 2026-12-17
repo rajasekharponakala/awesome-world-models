@@ -178,6 +178,7 @@ World models compress experience into a latent representation of how the world e
 
 ## Tutorials & Talks
 
+- [AI Dataset Atlas by WorldModelsAtlas](https://worldmodelsatlas.site/ai-dataset-atlas) - Source-linked dataset selection guide with downloadable blank CSV and HTML records for documenting world-model research choices.
 - [World Models (Ha & Schmidhuber blog)](https://worldmodels.github.io/) - Interactive article.
 - [Yann LeCun: A Path Towards Autonomous Machine Intelligence](https://openreview.net/forum?id=BZ5a1r-kVsf) - JEPA vision.
 - [Danijar Hafner: Dreamer talks](https://danijar.com/) - Dreamer series.
